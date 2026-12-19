@@ -4,17 +4,17 @@
     "url": "https://evolvepune.com",
     "icon": "https://icons.duckduckgo.com/ip3/evolvepune.com.ico",
     "slug": "evolve-pune",
-    "status": "down",
-    "uptime": "99.11%",
-    "uptimeDay": "78.94%",
+    "status": "up",
+    "uptime": "99.09%",
+    "uptimeDay": "60.69%",
     "uptimeWeek": "87.35%",
-    "uptimeMonth": "96.41%",
-    "uptimeYear": "97.97%",
-    "time": 908,
-    "timeDay": 1266,
-    "timeWeek": 1098,
-    "timeMonth": 1158,
-    "timeYear": 817,
+    "uptimeMonth": "95.81%",
+    "uptimeYear": "97.92%",
+    "time": 909,
+    "timeDay": 1231,
+    "timeWeek": 1108,
+    "timeMonth": 1159,
+    "timeYear": 818,
     "dailyMinutesDown": {
       "2025-12-23": 89,
       "2025-12-24": 41,
@@ -70,7 +70,7 @@
       "2026-10-24": 28,
       "2026-12-12": 953,
       "2026-12-17": 314,
-      "2026-12-19": 303
+      "2026-12-19": 566
     }
   },
   {
@@ -105,17 +105,17 @@
     "url": "https://iskconhinjewadi.com/",
     "icon": "https://icons.duckduckgo.com/ip3/iskconhinjewadi.com.ico",
     "slug": "iskcon-hinjewadi",
-    "status": "down",
-    "uptime": "98.97%",
-    "uptimeDay": "79.61%",
+    "status": "up",
+    "uptime": "98.95%",
+    "uptimeDay": "61.36%",
     "uptimeWeek": "87.49%",
-    "uptimeMonth": "96.46%",
-    "uptimeYear": "97.66%",
-    "time": 2045,
-    "timeDay": 1002,
-    "timeWeek": 845,
-    "timeMonth": 1021,
-    "timeYear": 2015,
+    "uptimeMonth": "95.86%",
+    "uptimeYear": "97.61%",
+    "time": 2044,
+    "timeDay": 995,
+    "timeWeek": 859,
+    "timeMonth": 1020,
+    "timeYear": 2014,
     "dailyMinutesDown": {
       "2026-07-16": 122,
       "2026-07-17": 166,
@@ -175,7 +175,7 @@
       "2026-10-24": 23,
       "2026-12-12": 948,
       "2026-12-17": 310,
-      "2026-12-19": 293
+      "2026-12-19": 556
     }
   }
 ]
